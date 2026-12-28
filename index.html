@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raima Tariq | Mobile App & Software Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --b0:#363a4f; --b1:#3b3f56; --b2:#474c67; --panel:#404560;
+  --t1:#f1f0f8; --t2:#b7b9ce; --t3:#9093ad;
+  --lilac:#b8a7f0; --butter:#f0d48a; --mint:#8fe0c0; --blush:#f2a7bd;
+  --bd:rgba(241,240,248,.1); --bd2:rgba(184,167,240,.45);
+  --disp:'Plus Jakarta Sans',system-ui,sans-serif; --sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --sh:6px 6px 0 rgba(0,0,0,.18);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--t1);background:var(--b0);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(40% 35% at 85% 10%,rgba(184,167,240,.16),transparent 60%),radial-gradient(38% 35% at 10% 85%,rgba(143,224,192,.13),transparent 60%),radial-gradient(35% 30% at 60% 60%,rgba(242,167,189,.08),transparent 60%)}
+.wrap{position:relative;z-index:2}
+.w{max-width:1160px;margin:0 auto;padding:116px 56px}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:68px;padding:0 56px;display:flex;align-items:center;justify-content:space-between;background:rgba(54,58,79,.78);backdrop-filter:blur(22px);border-bottom:1px solid var(--bd)}
+.logo{font-family:var(--disp);font-size:1.25rem;font-weight:700;color:var(--t1);text-decoration:none;letter-spacing:-.02em}
+.logo b{color:var(--lilac)}
+.nav-ul{display:flex;gap:30px;list-style:none;align-items:center}
+.nav-ul a{font-size:.76rem;font-weight:600;color:var(--t2);text-decoration:none;transition:.2s}
+.nav-ul a:hover{color:var(--t1)}
+.nav-cta{padding:9px 20px;border-radius:100px;background:var(--lilac);color:#2b2140;font-weight:700;box-shadow:3px 3px 0 rgba(0,0,0,.2)}
+
+.lbl{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac);margin-bottom:16px;padding:5px 12px;border-radius:100px;background:rgba(184,167,240,.12)}
+.sh{font-family:var(--disp);font-size:clamp(2.4rem,4.8vw,4rem);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin-bottom:14px}
+.sh em{font-style:normal;color:var(--lilac)}
+.sp{font-size:.92rem;color:var(--t2);line-height:1.8;max-width:420px}
+.card{background:var(--panel);border:1.5px solid var(--bd);border-radius:22px}
+
+#home{min-height:100vh;display:flex;align-items:center;padding:96px 56px 60px}
+.hero{max-width:1160px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:.7rem;font-weight:600;color:var(--t1);padding:8px 16px;border-radius:100px;background:var(--panel);border:1.5px solid var(--bd);box-shadow:var(--sh);margin-bottom:26px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(143,224,192,.5);animation:pg 2.2s infinite}
+@keyframes pg{70%{box-shadow:0 0 0 7px rgba(143,224,192,0)}100%{box-shadow:0 0 0 0 rgba(143,224,192,0)}}
+.h1{font-family:var(--disp);font-size:clamp(3rem,6vw,5.3rem);font-weight:700;line-height:1;letter-spacing:-.03em;margin-bottom:24px}
+.h1 em{font-style:normal;color:var(--lilac)}
+.h1 .b{color:var(--butter)}.h1 .m{color:var(--mint)}
+.hvp{font-size:1rem;color:var(--t2);line-height:1.85;max-width:460px;margin-bottom:32px}
+.hvp b{color:var(--t1);font-weight:600}
+.hbtns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 28px;border-radius:100px;font-weight:700;font-size:.82rem;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn-f{background:var(--lilac);color:#2b2140;box-shadow:var(--sh)}
+.btn-f:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 rgba(0,0,0,.2)}
+.btn-g{background:var(--panel);border:1.5px solid var(--bd);color:var(--t1);box-shadow:var(--sh)}
+.btn-g:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 rgba(0,0,0,.2)}
+.hero-card{padding:26px;box-shadow:var(--sh)}
+.hc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{padding:18px;border-radius:16px}
+.stat.l1{background:rgba(184,167,240,.16)}.stat.l2{background:rgba(143,224,192,.16)}.stat.l3{background:rgba(240,212,138,.16)}.stat.l4{background:rgba(242,167,189,.16)}
+.stat .n{font-family:var(--disp);font-size:2.1rem;font-weight:700;line-height:1}
+.stat.l1 .n{color:var(--lilac)}.stat.l2 .n{color:var(--mint)}.stat.l3 .n{color:var(--butter)}.stat.l4 .n{color:var(--blush)}
+.stat .l{font-size:.72rem;color:var(--t2);margin-top:6px}
+.hc-tags{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+.tg{padding:6px 13px;border-radius:100px;font-size:.68rem;font-weight:600;border:1.5px solid var(--bd);color:var(--t2)}
+.tg.a{border-color:var(--bd2);color:var(--lilac)}
+
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px;flex-wrap:wrap}
+.about-g{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:40px}
+.bio p{font-size:.95rem;color:var(--t2);line-height:1.95;margin-bottom:16px}
+.bio b{color:var(--t1);font-weight:600}
+.bio .c{color:var(--lilac);font-weight:700}
+.edu{margin-top:22px;padding:22px 24px;box-shadow:var(--sh)}
+.edu .k{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);font-weight:700;margin-bottom:8px}
+.edu .n{font-family:var(--disp);font-size:1.05rem;font-weight:600;color:var(--t1);margin-bottom:4px}
+.edu .d{font-size:.78rem;color:var(--t2)}
+.skgrp{margin-bottom:24px}
+.skh{font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 14px;border-radius:100px;font-size:.73rem;font-weight:500;border:1.5px solid var(--bd);color:var(--t2);background:var(--panel);transition:.2s}
+.chip:hover{border-color:var(--bd2);color:var(--lilac);transform:translateY(-2px)}
+
+.exp-item{display:grid;grid-template-columns:170px 1fr;gap:34px;padding:24px;margin-bottom:16px;box-shadow:var(--sh);transition:transform .2s}
+.exp-item:hover{transform:translate(-3px,-3px)}
+.exp-date{font-size:.72rem;font-weight:700;color:var(--mint)}
+.exp-place{font-size:.72rem;color:var(--t3);margin-top:5px}
+.exp-role{font-family:var(--disp);font-size:1.25rem;font-weight:600;color:var(--t1)}
+.exp-co{font-size:.84rem;font-weight:600;color:var(--lilac);margin:3px 0 12px}
+.exp-pts{list-style:none;display:flex;flex-direction:column;gap:7px}
+.exp-pts li{font-size:.82rem;color:var(--t2);line-height:1.7;padding-left:18px;position:relative}
+.exp-pts li::before{content:'';position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--butter)}
+
+.svc-g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{padding:28px 24px;box-shadow:var(--sh);transition:transform .2s}
+.svc:hover{transform:translate(-3px,-3px)}
+.svc .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:1.1rem;margin-bottom:18px;color:#2b2140}
+.svc:nth-child(1) .ic{background:var(--lilac)}.svc:nth-child(2) .ic{background:var(--mint)}.svc:nth-child(3) .ic{background:var(--butter)}
+.svc h3{font-family:var(--disp);font-size:1.2rem;font-weight:600;color:var(--t1);margin-bottom:10px}
+.svc p{font-size:.82rem;color:var(--t2);line-height:1.75;margin-bottom:16px}
+.svc ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.svc li{font-size:.78rem;color:var(--t2);line-height:1.6;padding-left:16px;position:relative}
+.svc li::before{content:'';position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--blush)}
+
+.proj-g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pc{overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .2s}
+.pc:hover{transform:translate(-3px,-3px)}
+.pc-vis{height:130px;display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:2rem;color:#2b2140}
+.pc-body{padding:20px}
+.pc-type{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--lilac);margin-bottom:8px}
+.pc-title{font-family:var(--disp);font-size:1.15rem;font-weight:600;color:var(--t1);margin-bottom:8px}
+.pc-obj{font-size:.78rem;color:var(--t2);line-height:1.7;margin-bottom:14px}
+.pc-stack{display:flex;flex-wrap:wrap;gap:6px;padding-top:12px;border-top:1.5px solid var(--bd)}
+.st{padding:4px 10px;border-radius:100px;font-size:.62rem;font-weight:600;border:1.5px solid var(--bd);color:var(--t2)}
+
+.ct{text-align:center;max-width:860px;margin:0 auto}
+.ct .lbl{margin-left:auto;margin-right:auto}
+.cth{font-family:var(--disp);font-size:clamp(2.6rem,6vw,4.8rem);font-weight:700;line-height:1.02;letter-spacing:-.03em;margin-bottom:16px}
+.cth em{font-style:normal;color:var(--lilac)}
+.ctsub{font-size:.94rem;color:var(--t2);max-width:420px;margin:0 auto 34px;line-height:1.8}
+.ct-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:34px}
+.ct-card{padding:28px 20px;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:8px;box-shadow:var(--sh);transition:transform .2s}
+.ct-card:hover{transform:translate(-3px,-3px)}
+.ct-ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:4px}
+.ct-card:nth-child(1) .ct-ic{background:rgba(184,167,240,.18)}.ct-card:nth-child(2) .ct-ic{background:rgba(143,224,192,.18)}.ct-card:nth-child(3) .ct-ic{background:rgba(242,167,189,.18)}
+.ct-ic svg{width:22px;height:22px;stroke-width:1.7;fill:none}
+.ct-card:nth-child(1) .ct-ic svg{stroke:var(--lilac)}.ct-card:nth-child(2) .ct-ic svg{stroke:var(--mint)}.ct-card:nth-child(3) .ct-ic svg{stroke:var(--blush)}
+.ct-card .t{font-size:.84rem;font-weight:700;color:var(--t1)}
+.ct-card .v{font-size:.74rem;color:var(--t2)}
+.btn-cta{display:inline-block;padding:16px 42px;border-radius:100px;background:var(--lilac);color:#2b2140;font-weight:700;font-size:.84rem;text-decoration:none;box-shadow:var(--sh);transition:transform .15s}
+.btn-cta:hover{transform:translate(-2px,-2px)}
+
+footer{border-top:1px solid var(--bd);padding:24px 56px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer p{font-size:.72rem;color:var(--t2)}
+footer span{color:var(--lilac)}
+.flinks{display:flex;gap:20px}
+.flinks a{font-size:.7rem;font-weight:600;color:var(--t2);text-decoration:none}
+.flinks a:hover{color:var(--lilac)}
+
+@media(max-width:960px){.hero{grid-template-columns:1fr;gap:40px}.about-g{grid-template-columns:1fr;gap:36px}.svc-g,.proj-g{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){nav,.w,#home{padding-left:22px;padding-right:22px}.w{padding-top:84px;padding-bottom:84px}.exp-item{grid-template-columns:1fr;gap:12px}.svc-g,.proj-g,.ct-cards{grid-template-columns:1fr}.nav-ul li:not(:last-child){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a href="#home" class="logo">Raima<b>.</b></a>
+  <ul class="nav-ul">
+    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li>
+    <li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home"><div class="hero">
+  <div>
+    <div class="pill"><span class="dot"></span> Open to work · Rawalpindi, Pakistan</div>
+    <h1 class="h1">Apps that are <em>fast,</em> <span class="b">friendly</span> &amp; <span class="m">built to last.</span></h1>
+    <p class="hvp">Computer Science graduate building <b>cross-platform mobile and software products</b> with Flutter, Kotlin, and KMP, plus AI-powered features. Ideas turned into tested, production-ready apps.</p>
+    <div class="hbtns"><a href="#projects" class="btn btn-f">See my work</a><a href="#contact" class="btn btn-g">Start a project</a></div>
+  </div>
+  <div class="hero-card card">
+    <div class="hc-grid">
+      <div class="stat l1"><div class="n">4</div><div class="l">Industry roles held</div></div>
+      <div class="stat l2"><div class="n">5</div><div class="l">Flagship projects</div></div>
+      <div class="stat l3"><div class="n">KMP</div><div class="l">One codebase, two platforms</div></div>
+      <div class="stat l4"><div class="n">2026</div><div class="l">CS Graduate · FAST NUCES</div></div>
+      <div class="hc-tags"><span class="tg a">Flutter</span><span class="tg a">Kotlin</span><span class="tg">KMP</span><span class="tg a">UI/UX</span><span class="tg">AI / NLP</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="about"><div class="w">
+  <div class="lbl">About me</div>
+  <h2 class="sh">The person behind<br>the <em>product</em></h2>
+  <div class="about-g">
+    <div class="bio">
+      <p>I'm a <span class="c">Computer Science graduate</span> from FAST NUCES Islamabad with professional experience building cross-platform mobile and software applications across mobile, AI, and enterprise domains.</p>
+      <p>My work sits at the overlap of <b>engineering rigour and product thinking.</b> You get a developer who understands business goals, not just technical specs, and who has shipped real, tested apps in production.</p>
+      <div class="edu card"><div class="k">Education</div><div class="n">FAST – National University of Computer &amp; Emerging Sciences</div><div class="d">BSc Computer Science · Class of 2026</div></div>
+    </div>
+    <div>
+      <div class="skgrp"><div class="skh">Languages</div><div class="chips"><span class="chip">Kotlin</span><span class="chip">Dart</span><span class="chip">Java</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C#</span><span class="chip">PHP</span></div></div>
+      <div class="skgrp"><div class="skh">Frameworks &amp; Tools</div><div class="chips"><span class="chip">Flutter</span><span class="chip">Kotlin Multiplatform</span><span class="chip">Agora SDK</span><span class="chip">JavaFX</span><span class="chip">SFML</span><span class="chip">OpenCV</span><span class="chip">TensorFlow Lite</span><span class="chip">Firebase</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">SQL Server</span><span class="chip">Android Studio</span><span class="chip">IntelliJ IDEA</span><span class="chip">Git / GitHub</span><span class="chip">Figma</span><span class="chip">Linux</span></div></div>
+      <div class="skgrp"><div class="skh">Strengths</div><div class="chips"><span class="chip">Manual Testing</span><span class="chip">UI/UX Design</span><span class="chip">Teamwork</span><span class="chip">Problem Solving</span><span class="chip">Adaptability</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="w">
+  <div class="lbl">Experience</div>
+  <h2 class="sh">Where I've<br><em>shipped work</em></h2>
+  <div style="margin-top:40px">
+    <div class="exp-item card"><div><div class="exp-date">Jul 2026 - Nov 2026</div><div class="exp-place">Islamabad, Pakistan</div></div><div><div class="exp-role">Junior App Developer</div><div class="exp-co">Sportech</div><ul class="exp-pts"><li>Built and maintained cross-platform apps with Flutter, Kotlin, and Kotlin Multiplatform (KMP).</li><li>Shared UI and business logic in KMP across Android and iOS.</li><li>Configured dev / staging / production flavors, build configs, and application IDs.</li><li>Implemented and tested livestreaming on the existing Agora SDK integration.</li><li>Performed extensive manual testing to find bugs, validate features, and verify fixes.</li></ul></div></div>
+    <div class="exp-item card"><div><div class="exp-date">Summer 2025</div><div class="exp-place">FAST NUCES</div></div><div><div class="exp-role">Mobile App Developer Intern</div><div class="exp-co">Decimal Solutions (SEAL Lab)</div><ul class="exp-pts"><li>Contributed to mobile app development with a focus on functionality and UI implementation.</li></ul></div></div>
+    <div class="exp-item card"><div><div class="exp-date">Jul 2024 - Oct 2024</div><div class="exp-place">FAST NUCES</div></div><div><div class="exp-role">Flutter Intern</div><div class="exp-co">IKNEX Lab</div><ul class="exp-pts"><li>Built the DEI MARC app through UI/UX development, Figma designs, and branding assets.</li></ul></div></div>
+    <div class="exp-item card"><div><div class="exp-date">Aug 2024 - Jan 2025</div><div class="exp-place">FAST NUCES</div></div><div><div class="exp-role">Undergraduate Lab Demonstrator</div><div class="exp-co">FAST NUCES</div><ul class="exp-pts"><li>Assisted and guided 50+ students in the Information &amp; Communication Technologies Lab.</li></ul></div></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="w">
+  <div class="head"><div><div class="lbl">Services</div><h2 class="sh">What I can<br><em>build for you</em></h2></div><p class="sp">Three focused services, each designed to solve a specific business challenge, delivered end to end.</p></div>
+  <div class="svc-g">
+    <div class="svc card"><div class="ic">01</div><h3>Mobile App Development</h3><p>Native Android and cross-platform apps that put your business in your customers' hands.</p><ul><li>Android-native with Kotlin; cross-platform via Flutter &amp; KMP</li><li>Real-time data, offline mode, push notifications</li><li>AI and API integrations from day one</li></ul></div>
+    <div class="svc card"><div class="ic">02</div><h3>UI / UX Design</h3><p>Interfaces that guide users toward action, not just screens that look good in a shot.</p><ul><li>Wireframes and prototypes in Figma</li><li>Flows designed to improve conversion</li><li>Design systems that scale consistently</li></ul></div>
+    <div class="svc card"><div class="ic">03</div><h3>Custom Software</h3><p>Business tools built around your workflow, not your workflow bent around off-the-shelf.</p><ul><li>Dashboards, inventory, reporting tools</li><li>Role-based access and automation</li><li>Java, C#, Python, or web tech</li></ul></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="w">
+  <div class="head"><div><div class="lbl">Portfolio</div><h2 class="sh">Selected <em>work</em></h2></div><p class="sp">Five projects across accessibility, community resources, e-commerce, social, and AI research.</p></div>
+  <div class="proj-g">
+    <div class="pc card"><div class="pc-vis" style="background:var(--lilac)">Ms</div><div class="pc-body"><div class="pc-type">Final Year Project</div><div class="pc-title">Mashal</div><p class="pc-obj">On-device accessibility middleware with OCR and OpenCV for real-time adaptive UI, no internet required.</p><div class="pc-stack"><span class="st">Kotlin</span><span class="st">TF Lite</span><span class="st">OpenCV</span></div></div></div>
+    <div class="pc card"><div class="pc-vis" style="background:var(--mint)">Ll</div><div class="pc-body"><div class="pc-type">AI / NLP Research</div><div class="pc-title">LLM Hallucination Detector</div><p class="pc-obj">Reduced hallucination error in Urdu-English text from 34.2% to 4.8% with Knowledge Graphs + RAG.</p><div class="pc-stack"><span class="st">Python</span><span class="st">Transformers</span><span class="st">RAG</span></div></div></div>
+    <div class="pc card"><div class="pc-vis" style="background:var(--butter)">De</div><div class="pc-body"><div class="pc-type">Cross-Platform App</div><div class="pc-title">DEI MARC</div><p class="pc-obj">Community app bringing 40+ diversity, equity &amp; inclusion resources into one Flutter experience.</p><div class="pc-stack"><span class="st">Flutter</span><span class="st">Dart</span><span class="st">Figma</span></div></div></div>
+    <div class="pc card"><div class="pc-vis" style="background:var(--blush)">So</div><div class="pc-body"><div class="pc-type">Social Platform</div><div class="pc-title">Socially</div><p class="pc-obj">Full social app with posts, feeds, profiles, and offline browsing backed by real-time sync.</p><div class="pc-stack"><span class="st">Kotlin</span><span class="st">PHP</span><span class="st">Firebase</span></div></div></div>
+    <div class="pc card"><div class="pc-vis" style="background:linear-gradient(135deg,var(--lilac),var(--blush))">Sv</div><div class="pc-body"><div class="pc-type">E-Commerce Platform</div><div class="pc-title">ShopVerse</div><p class="pc-obj">Role-based e-commerce covering shopping, inventory, and order fulfilment with a live admin dashboard.</p><div class="pc-stack"><span class="st">C#</span><span class="st">SQL Server</span><span class="st">RBAC</span></div></div></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="w"><div class="ct">
+  <div class="lbl">Contact</div>
+  <h2 class="cth">Let's build<br><em>something great</em></h2>
+  <p class="ctsub">Ready to turn your idea into reality? Let's talk about your project.</p>
+  <div class="ct-cards">
+    <a href="mailto:rymatariq@gmail.com" class="ct-card card"><div class="ct-ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,14 22,4"/></svg></div><div class="t">Email</div><div class="v">rymatariq@gmail.com</div></a>
+    <a href="tel:+923441518302" class="ct-card card"><div class="ct-ic"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></div><div class="t">Phone</div><div class="v">+92 344 1518302</div></a>
+    <a href="https://www.linkedin.com/in/ryma-tariq-48768b284" target="_blank" rel="noopener" class="ct-card card"><div class="ct-ic"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></div><div class="t">LinkedIn</div><div class="v">ryma-tariq</div></a>
+  </div>
+  <a href="mailto:rymatariq@gmail.com" class="btn-cta">Start a conversation</a>
+</div></div></section>
+
+<footer>
+  <p>© 2026 <span>Raima Tariq</span>. All rights reserved.</p>
+  <div class="flinks"><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a></div>
+</footer>
+
+</div>
+</body>
+</html>
